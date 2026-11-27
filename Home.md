@@ -2,6 +2,8 @@
 
 Welcome to the ACDB: Wiki. 
 
+![alt](https://i.ibb.co/thcsScx/Logo.png)
+
 As well as on Curseforge, I'll release updates here too, along with accompanying texts to explain how features work and how to make the most of the addon! 
 
 ![alt](https://media.forgecdn.net/attachments/2273/876/1-new-png.png)
@@ -40,7 +42,9 @@ Here's a list of the tiles/options and what they do.
 * **Mind Map** - Automatically links people with organizations and other people to show associations 
 * **Compendium**  - A catalogue of all known creatures and spells, showing strengths and Weaknesses.
 
-## More in depth
+
+***
+
 
 
 
