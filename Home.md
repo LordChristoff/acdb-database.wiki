@@ -22,3 +22,25 @@ By no means, this is not an attempt to cover up AI usage. I openly embrace it to
 
 For that reason the addon is free to use and in the public domain. 
 
+
+***
+
+## Tiles
+
+Here's a list of the tiles/options and what they do. 
+
+* **Casefiles** - This allows the user of the addon to create 'casefiles' of new cases for the guild members to track and add to as they do along. They link to the 'people' files and 'evidence' files. 
+* **People** - Like the casefiles but for people instead
+* **Organizations** - Like the Casefiles and people, but for organizations instead
+* **Evidence** - Like the prior entries but for evidence instead
+* **Investigate & Lab** - For holding investigations, analysing evidence and re-rolling to determine if there's more than meets the eye. 
+* **Corkboard** - Linking evidence together (like the do in old movie films) 
+* **Azeroth Map** - Pin elements on the map, where you found evidence or sightings.  
+* **Timelines** - Creates a timeline of evidence for a casefile, including testimonies, evidence found and logs
+* **Mind Map** - Automatically links people with organizations and other people to show associations 
+* **Compendium**  - A catalogue of all known creatures and spells, showing strengths and Weaknesses.
+
+## More in depth
+
+
+
