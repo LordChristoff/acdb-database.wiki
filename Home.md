@@ -44,7 +44,15 @@ Here's a list of the tiles/options and what they do.
 
 
 ***
+## Utility
 
+In this addon there's a utility bar that allows: 
+
+* Dipping in and out of Detective status
+* Opening the addon
+* Open the field journal 
+* Open the roll check
+* Sync records to the rest of the guild
 
 
 
