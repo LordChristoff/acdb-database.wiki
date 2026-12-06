@@ -27,9 +27,7 @@ Title: CustomTRPArt
 
 Easiest way is to open notepad, making sure you have the correct information (like in the image) and save it as a .toc file within the 'CustomTRPArt' folder. 
 
-**Note, if it's not a .toc file it will not work.**  
-
-(see image) 
+**Note, if it's not a **.toc** file or **TOC file** type it will not work.**  
 
 (note, the tile should match the title of the file and the Interface number should match WoW's current build)
 
