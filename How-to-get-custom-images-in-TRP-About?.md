@@ -8,6 +8,8 @@ Find the image you want, make sure it's not to big as it has to fit proportions 
 
 128x128, 256x256, 512x512, 1024x1024, 512x256 (for banner) or 512x128 (for banner). 
 
+You can convert an image size [HERE](https://www.iloveimg.com/resize-image)
+
 # Three | Convert
 
 You need to convert the image into a BLP, a converter can be found [HERE](https://blp-convert.haaxor1689.dev/)
