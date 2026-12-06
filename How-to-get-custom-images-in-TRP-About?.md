@@ -18,12 +18,16 @@ Make sure the Alpha size is 8 with DXT5 for formatting.
 
 # Four | Toc file
 
-In the 'CustomTRPArt' folder, you need to make a 'toc' file with the following information:
+In the 'CustomTRPArt' folder you created, you need to make a 'toc' file with the following information:
 
 Interface: 16001
 Title: CustomTRPArt
 
 <img width="197" height="80" alt="toc" src="https://github.com/user-attachments/assets/4b0adcfe-c52e-4410-aa5a-23a2aa8e1421" />
+
+Easiest way is to open notepad, making sure you have the correct information (like in the image) and save it as a .toc file within the 'CustomTRPArt' folder. 
+
+**Note, if it's not a .toc file it will not work.**  
 
 (see image) 
 
