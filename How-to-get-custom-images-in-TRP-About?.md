@@ -37,5 +37,7 @@ Add the converted .blp image into the folder made, which in this case is 'Custom
 
 To add to TRP3 'About', use the string `{p:c}{img:Interface\AddOns\CustomTRPArt\[filenamehere]:160:160}{/p}` Within the editor, replacing the [filenamehere] with the name of the file in the folder, do not include the brackets. 
 
+# Final notes
 
+If you find the image isn't loading, it could be a mismatch in names or the correct build version isn't in the .toc file. To check, you can go to the addons menu and see if the 'CustomTRPARt' (or whatever you called it) is incompatible or not, if it is not compatible you've probably got the wrong build number. 
 
