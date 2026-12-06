@@ -29,7 +29,7 @@ Title: CustomTRPArt
 
 (note, the tile should match the title of the file and the Interface number should match WoW's current build)
 
-You can use command **/run print(GetBuildInfo())** to get the wow build info. It will be the last 5 digits of the string it gives you. 
+You can use command `/run print(GetBuildInfo())` to get the wow build info. It will be the last 5 digits of the string it gives you. 
 
 # Five | Add the converted image
 
