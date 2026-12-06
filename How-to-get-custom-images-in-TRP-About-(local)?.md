@@ -1,3 +1,8 @@
+# NOTE THIS IS ONLY CLIENT SIDE
+Warcraft's systems to not allow for broadcasting such files over TRP and only you can see it. 
+
+***
+
 # One | Folder
 
 Make a folder in the `World of Warcraft\_retail_\Interface\AddOns` folder called 'CustomTRPArt' or whatever you feel like. 
