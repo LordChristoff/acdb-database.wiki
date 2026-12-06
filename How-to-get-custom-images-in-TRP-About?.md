@@ -35,7 +35,7 @@ Add the converted .blp image into the folder made, which in this case is 'Custom
 
 # Six | Add to TRP
 
-To add to TRP3 'About', use the string `{p:c}{img:Interface\AddOns\CustomTRPArt\[filenamehere]:160:160}{/p}` Within the editor, replacing the [filenamehere] with the name of the file in the folder, do not include the brackets. 
+To add to TRP3 'About', use the string `{p:c}{img:Interface\AddOns\CustomTRPArt\[filenamehere]:160:160}{/p}` Within the editor, replacing the [filenamehere] with the name of the file in the folder, do not include the brackets or file extention. 
 
 # Final notes
 
