@@ -1,6 +1,6 @@
 # One | Folder
 
-Make a folder in the \Interface\Addons called 'CustomTRPArt' or whatever you feel like. 
+Make a folder in the `World of Warcraft\_retail_\Interface\AddOns` folder called 'CustomTRPArt' or whatever you feel like. 
 
 # Two | Image
 
