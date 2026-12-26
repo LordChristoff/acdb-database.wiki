@@ -1,1 +1,1 @@
-![alt](https://i.ibb.co/thcsScx/Logo.png)
+[Curseforge Page](https://www.curseforge.com/wow/addons/detective-database)
